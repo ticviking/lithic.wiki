@@ -1,6 +1,6 @@
 Welcome to the lithic wiki!
 
-It's mostly a scratch pad full of design notes for the mod. 
+It's mostly a scratch pad full of design notes for the pack at the moment. 
 
 # Lithics
 
@@ -17,7 +17,7 @@ Very early game is characterized by a lack of safety and the use of natural reso
   - World Interactions
   - Some kind of soaking pot?
 - Building blocks are built out of earth, fibre and wood.
-- Inefficient recipes for many basic resources that fit on a 2x2 or use the primitive crafting mod will allow successful pastoral living without further advancement, and should provide a sense of accomplishment when you advance and unlock the improved recipes. 
+- Inefficient recipes for many basic resources that fit on a 2x2 or use the primitive crafting mod will allow successful pastoral living without further advancement, and should provide a sense of accomplishment when you advance and unlock the improved recipes.
 
 ## Paleolithic
 
@@ -35,6 +35,7 @@ Once we have access to the Masonry Crucible we can also begin using refactory br
 
 The Refactory furnace can melt high temp metals at much lower material efficiency(but much higher automation)
 
-## Mechanolithic
 
-Eventually we will be able to build a proper smelter allowing for automated ore doubling, automation and general minecraft end game fun. 
+## Mechanolithic
+ The age of the industrial revolution. Much more sophisticated automation and refining is possible, and the classic minecraft endgame activities are in reach. Massive farms, automated mines, trips to the end, etc. 
+
